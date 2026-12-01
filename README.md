@@ -35,12 +35,10 @@ Infraestrutura como código simulando AWS localmente: bucket S3 servindo site es
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="40" height="40" alt="Terraform"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40" alt="AWS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" width="40" height="40" alt="AWS"/>
 </p>
 
 ## 📊 Atividade
-
-<img src="https://raw.githubusercontent.com/gist/JodsonA/663eaca950f00d178c2444a1a363023d/raw/32691cba50e17ed0829f10722d85b687faefd7a0/gitcard.svg" height="300" alt="GitHub card"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JodsonA/JodsonA/output/github-contribution-grid-snake-dark.svg"/>
