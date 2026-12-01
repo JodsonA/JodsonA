@@ -10,6 +10,10 @@
 
 ## 🚀 Projetos em destaque
 
+### 🛍️ [Loja Revenda](https://github.com/JodsonA/loja-revenda)
+Loja online para revendedoras de Natura, Boticário e Tupperware. As clientes montam o pedido pelo link e a lojista recebe tudo num painel, com o estoque baixando sozinho. O destaque é a **importação da revista em PDF**: o sistema lê nomes, códigos, preços "de/por" e fotos de mais de 1.000 produtos por revista, e a lojista revisa e aprova antes de publicar.
+`Python` `FastAPI` `React` `TypeScript` `MySQL` `Docker`
+
 ### 🎮 [Código Fonte: As Crônicas do Compilador](https://github.com/JodsonA/codigo-fonte-jogo) · [▶ Jogar agora](https://jodsona.github.io/codigo-fonte-jogo/)
 RPG idle educativo para navegador sobre os pilares da orientação a objetos (abstração, encapsulamento, herança e polimorfismo) e a história da programação. Batalhas automáticas, sistema de coleção de heróis, enigmas de código e progresso offline.
 `TypeScript` `Phaser 3` `Vite`
@@ -33,6 +37,8 @@ Infraestrutura como código simulando AWS localmente: bucket S3 servindo site es
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="40" height="40" alt="Terraform"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" width="40" height="40" alt="AWS"/>
